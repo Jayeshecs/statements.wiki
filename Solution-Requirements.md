@@ -1,5 +1,5 @@
 # Requirement
-##R1 - M - View & capture standard transaction detail
+### R1 - M - View & capture standard transaction detail
 Standard detail of an transaction is as below - 
 
 | Detail|Description| 
@@ -12,7 +12,7 @@ Standard detail of an transaction is as below -
 |Reference |Transaction reference number (if any) |
 |Narration |Narration associated with this transaction |
 
-##R2 - M - Ability to load bank statements
+### R2 - M - Ability to load bank statements
 It must be possible for user to upload statements of Bank account, Credit card, etc. 
 
 **TODO**
