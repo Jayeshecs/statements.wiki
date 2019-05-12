@@ -11,3 +11,5 @@ The **Statements Manager** project aims to develop a Web based solution to addre
 - Analytics of income vs expense vs savings by Period (Weekly, Monthly, Annual)
 - Optionally, store all transactions securely on your favorite cloud stores - GDrive, DropBox, etc.
 - Many many more
+
+Refer [Solution Requirements](https://github.com/Jayeshecs/statements/wiki/Solution-Requirements) page for more detail
