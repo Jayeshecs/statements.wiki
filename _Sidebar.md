@@ -1,3 +1,4 @@
-[[Requirements|Requirements]]
-[[Functional Solution|Functional Solution]]
-[[Technical Architecture|Technical Architecture]]
+[[Requirements|Solution Requirements]]  
+[[Functional Solution|Functional Solution]]  
+[[Technical Architecture|Technical Architecture]]  
+
